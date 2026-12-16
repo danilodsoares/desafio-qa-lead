@@ -1,0 +1,107 @@
+name: Bug Report
+description: Reportar um bug encontrado em teste ou reportado por jogadores
+title: "[BUG] "
+labels: ["bug", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha todos os campos. Bugs **Críticos** devem ser comunicados também no canal do time, imediatamente.
+
+  - type: dropdown
+    id: severidade
+    attributes:
+      label: Severidade
+      options:
+        - Crítico (crash, perda de progresso, bloqueio de gameplay ou de compra)
+        - Alto (feature principal quebrada, com workaround)
+        - Médio (funcionalidade secundária afetada)
+        - Baixo (visual, texto, polimento)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Jogadores afetados (estimativa)
+      options:
+        - "< 1%"
+        - "1% a 3%"
+        - "3% a 10%"
+        - "> 10%"
+        - Desconhecido
+    validations:
+      required: true
+
+  - type: dropdown
+    id: fonte
+    attributes:
+      label: Onde foi encontrado
+      options:
+        - Build de Feature/QA (Shift Left)
+        - Smoke Test
+        - Regression Test
+        - Exploratory Test
+        - Code Freeze
+        - Produção / LIVE (comunidade)
+    validations:
+      required: true
+
+  - type: input
+    id: build
+    attributes:
+      label: Build / versão
+      placeholder: "ex.: 0.42.1 (build semanal 2027-W03)"
+    validations:
+      required: true
+
+  - type: input
+    id: plataforma
+    attributes:
+      label: Plataforma / dispositivo
+      placeholder: "ex.: PC Windows 11 / PS5 / Android 14"
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: atual
+    attributes:
+      label: Resultado atual
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequencia
+    attributes:
+      label: Frequência
+      options:
+        - Sempre (100%)
+        - Frequente (> 50%)
+        - Ocasional (< 50%)
+        - Raro / uma vez
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências
+      description: Vídeo, screenshots, logs, ID da conta / sessão
