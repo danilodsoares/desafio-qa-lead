@@ -21,7 +21,7 @@
 
 ## Regression Test
 
-- **Completa (P0–P3):** executada assim que o primeiro Release Candidate fica pronto, semanas antes do Code Freeze. Ver a [Matriz de Regressão](../artefatos/matriz-regressao.md).
+- **Completa (P0–P3):** executada assim que o primeiro Release Candidate fica pronto, semanas antes do Code Freeze. Ver o [modelo de Regression Test](../artefatos/matriz-regressao.md) e o [modelo de Test Cases](../artefatos/modelo-test-case.md).
 - **Reduzida (P0 + P1):** usada quando é preciso rodar uma regressão durante a fase de desenvolvimento.
 - **Comunicação durante a run:** como o teste é longo, o QA Lead comunica os bugs críticos **assim que são encontrados**, sem esperar o fim da regressão.
 - **Report final:** sucessos, falhas, bugs novos, **áreas de maior impacto** e destaque para os bugs críticos.

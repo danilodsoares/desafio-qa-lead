@@ -40,8 +40,9 @@ Estes são materiais prontos para uso, que mostram como as decisões acima funci
 |----------|----------------|
 | [QA Success Criteria](artefatos/qa-success-criteria.md) | Critérios objetivos para o QA Lead assinar (ou recusar) um release, mais os indicadores de acompanhamento |
 | [Smoke Test Checklist](artefatos/smoke-test-checklist.md) | Casos P0 executados em toda build semanal |
-| [Matriz de Regressão](artefatos/matriz-regressao.md) | Áreas do jogo × prioridade × tipo de execução |
-| [Matriz de Personas (Exploratório)](artefatos/matriz-personas-exploratorio.md) | Testes exploratórios guiados por perfis de jogador |
+| [Modelo de Test Cases](artefatos/modelo-test-case.md) | Modelo para escrever os Test Cases de cada Test Suite |
+| [Modelo de Regression Test](artefatos/matriz-regressao.md) | Acompanhamento da run de regressão: Test Suites, QA responsável, status e bugs |
+| [Matriz de Personas (Exploratório)](artefatos/matriz-personas-exploratorio.md) | Personas × casos de teste para guiar os testes exploratórios |
 | [Template de Report de Teste](artefatos/template-report-teste.md) | Report padrão de Smoke e Regressão para producers, leads e stakeholders |
 | [Template de Bug Report](.github/ISSUE_TEMPLATE/bug_report.yml) | Issue form com severidade, % de jogadores afetados e build |
 

@@ -2,19 +2,66 @@
 
 [← Voltar ao README](../README.md)
 
-**Quando:** em qualquer fase e em qualquer build · **Duração:** de 1h a 4h por Persona · **Formato:** sessão com timebox, não 100% scriptada
+**Quando:** em qualquer fase e em qualquer build · **Duração:** de 1h a 4h, conforme a Persona · **Formato:** não 100% scriptado
 
-Cada Persona "acessa" uma parte e um estágio diferente do jogo, o que leva o QA a interagir de formas que os testes scriptados não cobrem.
+Cada Persona "acessa" diferentes partes e estágios do jogo, o que leva o QA a explorar formas diferentes de interagir com ele. O **x** marca os casos de teste que cada Persona deve cobrir.
 
-| Persona | Estado da conta | Foco da exploração | Duração |
-|---------|-----------------|--------------------|:-------:|
-| **Novato** | Conta nova, nível 1 | Onboarding, tutorial, primeiras recompensas, primeira partida | 1h |
-| **Jogador em progresso** | Meio da progressão | Desbloqueios, economia, curva de dificuldade | 2h |
-| **Veterano** | Endgame, inventário cheio | Limites de inventário e de moeda, conteúdo final, ranking | 3h |
-| **Jogador que retorna** | Conta de uma versão anterior | Migração de save, mudanças de balanceamento, itens legados | 2h |
-| **Jogador social** | Em party / clã | Convites, party entrando no matchmaking, chat, troca de líder | 2h |
-| **Conexão instável** | Qualquer estado | Lag, queda e reconexão em momentos críticos (fim de partida, compra) | 2h |
-| **Comprador** | Com moeda premium | Fluxo de compra, entrega de itens, compra interrompida | 1h |
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" rowspan="2">Personas</th>
+      <th colspan="8">Casos de teste</th>
+    </tr>
+    <tr>
+      <th>Login</th>
+      <th>Completar o FTUE e Tutoriais</th>
+      <th>Progredir na Campanha principal</th>
+      <th>Comprar IAPs</th>
+      <th>Completar desafios diários e missões</th>
+      <th>Jogar o Multiplayer</th>
+      <th>Jogar eventos</th>
+      <th>Usar as features Sociais</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Persona 1:</b></td>
+      <td>Novo jogador, casual. Mora no Brasil e não costuma gastar em jogos. Joga apenas para passar o tempo durante o trajeto no metrô</td>
+      <td align="center"></td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center"></td>
+      <td align="center">x</td>
+      <td align="center"></td>
+      <td align="center">x</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td><b>Persona 2:</b></td>
+      <td>Jogador antigo hardcore. Jogador whale top 5 do servidor americano. Passa horas jogando por dia</td>
+      <td align="center">x</td>
+      <td align="center"></td>
+      <td align="center"></td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+    </tr>
+    <tr>
+      <td><b>Persona 3:</b></td>
+      <td>Jogador novo, hardcore. Gostou bastante do jogo e busca uma progressão rápida. Passa horas jogando por dia e busca nos fóruns sobre glitches e formas diferentes de progredir rapidamente</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+      <td align="center"></td>
+      <td align="center">x</td>
+      <td align="center">x</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Sessão de Edge Cases
 
@@ -29,5 +76,5 @@ Casos específicos que não aparecem no dia a dia dos testes scriptados, por exe
 ## Saída de cada sessão
 
 - Bugs reportados no [template de bug](../.github/ISSUE_TEMPLATE/bug_report.yml)
-- Novos casos candidatos à [Matriz de Regressão](matriz-regressao.md)
+- Novos casos candidatos ao [Regression Test](matriz-regressao.md)
 - Notas sobre áreas de risco para as próximas sessões
