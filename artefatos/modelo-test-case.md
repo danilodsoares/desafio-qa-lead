@@ -6,13 +6,13 @@ Modelo usado por QA para escrever os Test Cases de cada Test Suite, tanto nos Te
 
 | ID | Test Case | Pre conditions | Test Steps | Expected Results | Notes |
 |----|-----------|----------------|------------|------------------|-------|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+| 6 | | | | | |
+| 7 | | | | | |
+| 8 | | | | | |
+| 9 | | | | | |
+| 10 | | | | | |
