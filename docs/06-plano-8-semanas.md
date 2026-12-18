@@ -27,7 +27,6 @@ gantt
     Matriz de Personas + Exploratório      :c2, 2027-02-01, 21d
     Performance / Network / Compatibility  :c3, 2027-02-08, 21d
     section Time
-    1:1 semanais + pairing com o QA Lead   :d1, 2027-01-04, 56d
     Retrospectiva e ajustes                :d2, 2027-02-22, 7d
 ```
 
